@@ -12,7 +12,7 @@ public class EcrireFichier
         try
         {
             File.WriteAllText(nomFichier, contenu);
-            Console.WriteLine("Ecriture terminéee dans le fichier " + nomFichier);
+            Console.WriteLine("Ecriture terminée dans le fichier " + nomFichier);
         }
         catch (IOException e)
         {
